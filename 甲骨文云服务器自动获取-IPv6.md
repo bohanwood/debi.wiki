@@ -20,7 +20,7 @@ LinkLocalAddressing = ipv6
 NTP = 169.254.169.254
 ```
 
-注意要把 `Name` 那里的值改成实际的网卡名称。
+注意要把 `eth0` 改成实际的网卡名称。
 
 接下来禁用默认的 `ifupdown` 并启用 `systemd-networkd`。注意下面的命令需要一次过执行，不然网络停掉之后 SSH 也会断线。`eth0` 要改成实际的网卡名称。
 
