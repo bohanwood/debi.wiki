@@ -32,7 +32,6 @@ systemctl stop networking && systemctl stop ifup@eth0 && systemctl start systemd
 
 ```
 systemctl enable systemd-networkd
-systemctl disable networking
 apt purge -y --auto-remove ifupdown isc-dhcp-client
 ```
 
