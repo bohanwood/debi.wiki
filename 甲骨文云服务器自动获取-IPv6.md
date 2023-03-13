@@ -15,8 +15,7 @@ ___
 Name = eth0
 
 [Network]
-DHCP = ipv4
-LinkLocalAddressing = ipv6
+DHCP = yes
 NTP = 169.254.169.254
 ```
 
